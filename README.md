@@ -48,6 +48,7 @@ Dilatih selama 50 epoch dan menunjukkan tren konvergensi loss yang stabil:
 <p align="center">
   <img src="trash_detection_aug_v2/results.png" alt="Evaluasi" width="600">
 </p>
+
 ### 2. Model Klasifikasi (EfficientNet-B0)
 Dilatih selama 10 epoch menggunakan framework PyTorch dengan Optimizer Adam dan akselerasi GPU:
 * **Akurasi Pengujian (Test Set)**: 96%
