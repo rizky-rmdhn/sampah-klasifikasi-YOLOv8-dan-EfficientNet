@@ -61,6 +61,9 @@ Dilatih selama 10 epoch menggunakan framework PyTorch dengan Optimizer Adam dan 
 
 Sistem menunjukkan nilai variasi generalisasi yang wajar (*Acceptable Variance*) dengan gap performa yang sangat kecil (3.03%), menandakan model bebas dari fenomena *severe overfitting*.
 
+<p align="center">
+  <img src="confusion_matrix.png" alt="CM" width="600">
+</p>
 ---
 
 ## 💻 Fitur Aplikasi Web (TrashSCAN)
