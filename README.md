@@ -45,9 +45,6 @@ Dilatih selama 50 epoch dan menunjukkan tren konvergensi loss yang stabil:
 * **Precision**: 62%
 * **mAP50**: 47%
 * *Catatan*: Model memiliki tantangan minor berupa kerentanan terhadap *ghost detection* (salah mendeteksi latar belakang kosong tempat sampah sebagai sampah).
-<p align="center">
-  <img src="trash_detection_aug_v2/results.png" alt="Evaluasi" width="600">
-</p>
 
 ### 2. Model Klasifikasi (EfficientNet-B0)
 Dilatih selama 10 epoch menggunakan framework PyTorch dengan Optimizer Adam dan akselerasi GPU:
@@ -62,7 +59,7 @@ Dilatih selama 10 epoch menggunakan framework PyTorch dengan Optimizer Adam dan 
 Sistem menunjukkan nilai variasi generalisasi yang wajar (*Acceptable Variance*) dengan gap performa yang sangat kecil (3.03%), menandakan model bebas dari fenomena *severe overfitting*.
 
 <p align="center">
-  <img src="confusion_matrix.png" alt="CM" width="600">
+  <img src="docs/images/confusion_matrix.png" alt="CM" width="600">
 </p>
 ---
 
@@ -81,11 +78,11 @@ Selain web app, proyek ini juga punya **Command-Line Interface (CLI)** buat yang
 
 ### Cara Pake
 
-Buka **CMD** dari folder `sampah\`:
+Buka **CMD** dari folder project:
 
 ```cmd
-C:\Users
-izki\Documents\sampah>trashscan
+cd C:/Users/rizki/Documents/sampah
+trashscan
 ```
 
 Nanti muncul menu interaktif. Atau langsung pake perintah:
