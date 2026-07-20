@@ -46,6 +46,10 @@ Dilatih selama 50 epoch dan menunjukkan tren konvergensi loss yang stabil:
 * **mAP50**: 47%
 * *Catatan*: Model memiliki tantangan minor berupa kerentanan terhadap *ghost detection* (salah mendeteksi latar belakang kosong tempat sampah sebagai sampah).
 
+<p align="center">
+  <img src="docs/images/results.png" alt="Training Curves" width="600">
+</p>
+
 ### 2. Model Klasifikasi (EfficientNet-B0)
 Dilatih selama 10 epoch menggunakan framework PyTorch dengan Optimizer Adam dan akselerasi GPU:
 * **Akurasi Pengujian (Test Set)**: 96%
