@@ -187,7 +187,7 @@ html, body, [class*="css"] {
 # LOAD MODEL
 @st.cache_resource
 def load_models():
-    yolo = YOLO("YOLOv8m.pt")
+    yolo = YOLO("models/YOLOv8m.pt")
     base_model = EfficientNetB0(weights=None, include_top=False, input_shape=(224,224,3))
     x = base_model.output
     x = GlobalAveragePooling2D()(x)
@@ -196,7 +196,7 @@ def load_models():
     x = Dropout(0.2)(x)
     output = Dense(2, activation='softmax')(x)
     eff = Model(inputs=base_model.input, outputs=output)
-    eff.load_weights("best_model.h5")
+    eff.load_weights("models/best_model.h5")
     eff.trainable = False
     return yolo, eff
 

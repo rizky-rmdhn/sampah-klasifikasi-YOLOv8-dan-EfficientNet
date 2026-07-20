@@ -1,0 +1,27 @@
+# Dataset (download terpisah)
+data/
+dataset_efficientnet/
+TACO-*/
+
+# Training artifacts
+trash_detection_aug_v2/
+
+# Model weights (download via models/download_models.py)
+models/YOLOv8m.pt
+models/best_model.h5
+models/best_model.keras
+models/efficientnet_model.pth
+!models/download_models.py
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db

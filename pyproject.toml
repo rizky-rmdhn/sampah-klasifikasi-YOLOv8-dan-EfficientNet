@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trashscan"
+version = "1.0.0"
+description = "Waste Detection & Classification CLI — YOLOv8 + EfficientNet"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "ultralytics>=8",
+    "tensorflow>=2.19",
+    "opencv-python>=4.8",
+    "pillow>=10",
+    "numpy",
+    "streamlit",
+]
+
+[project.scripts]
+trashscan = "trashscan.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = {find = {include = ["trashscan*"]}}

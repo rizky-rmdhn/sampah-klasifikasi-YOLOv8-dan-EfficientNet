@@ -74,3 +74,54 @@ Aplikasi berbasis web **TrashSCAN** menyediakan antarmuka pengguna interaktif ya
 * **Panel Hasil Analisis**: Ringkasan interaktif dalam bentuk metrik jumlah total objek yang berhasil terdeteksi serta rincian klasifikasi per kategori sampah.
 
 ---
+
+## 🖥️ TrashSCAN CLI
+
+Selain web app, proyek ini juga punya **Command-Line Interface (CLI)** buat yang lebih suka kerja di terminal.
+
+### Cara Pake
+
+Buka **CMD** dari folder `sampah\`:
+
+```cmd
+C:\Users
+izki\Documents\sampah>trashscan
+```
+
+Nanti muncul menu interaktif. Atau langsung pake perintah:
+
+| Perintah | Fungsi |
+|---|---|
+| `trashscan` | Menu interaktif |
+| `trashscan predict <file>` | Deteksi 1 gambar |
+| `trashscan batch <folder>` | Proses semua gambar di folder |
+| `trashscan web` | Buka web app Streamlit |
+| `trashscan --version` | Cek versi |
+
+### Contoh
+
+```cmd
+trashscan predict "data/foto.jpg" -o hasil/
+trashscan batch ./dataset-lapangan/
+trashscan predict sampah.jpeg --conf 0.2
+trashscan web
+```
+
+### Output CLI
+
+```
+╔══════════════════════════════════╗
+║        TrashSCAN v1.0           ║
+║  Waste Detection & Classification ║
+╚══════════════════════════════════╝
+
+  📷 Processing: sampah.jpg
+  Hasil Deteksi:
+  ──────────────────────────────────────────────
+  #   Kategori       Confidence   Posisi
+  ──────────────────────────────────────────────
+  1   🔴 anorganik    100.0%      (304,177)→(700,599)
+  ──────────────────────────────────────────────
+  Total: 1 objek  0 Organik  1 Anorganik
+  📁 Output: hasil/sampah_result.jpg
+```
