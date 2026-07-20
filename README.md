@@ -1,5 +1,13 @@
 # Klasifikasi Sampah Organik dan Anorganik pada Tempat Sampah di Perumahan Menggunakan YOLOv8 dan EfficientNet
 
+![Python](https://img.shields.io/badge/python-3.10+-blue?logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-2.19-orange?logo=tensorflow)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-8.3-red?logo=ultralytics)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.45-FF4B4B?logo=streamlit)
+![GitHub last commit](https://img.shields.io/github/last-commit/rizky-rmdhn/sampah-klasifikasi-YOLOv8-dan-EfficientNet)
+![GitHub repo size](https://img.shields.io/github/repo-size/rizky-rmdhn/sampah-klasifikasi-YOLOv8-dan-EfficientNet)
+[![Hak Cipta](https://img.shields.io/badge/Hak%20Cipta-EC002025147393-green)](https://pdki-indonesia.dgip.go.id/detail/EC002025147393)
+
 An end-to-end Computer Vision system for real-time waste detection and categorization in residential waste bins.
 
 ---
